@@ -639,5 +639,6 @@
 "সর্বনিম্ন দাম ছোট লাল লেখায় দেখান": "Show minimum price in small red text",
 "🏷️ দামের তালিকায় বিক্রির দাম হালকা হলুদে, দূর থেকে পড়া যায় না": "🏷️ Selling prices in the list are soft yellow, hard to read from afar",
 "↓ সর্বনিম্ন দাম দামের নিচে ছোট হালকা লাল লেখায়": "↓ Minimum price shown small in faint red under the price",
-"দুইটাই আরও → Backup · PIN · Update → দাম দেখানো থেকে বন্ধ করা যায়": "Both can be turned off in More → Backup · PIN · Update → Price display"
+"দুইটাই আরও → Backup · PIN · Update → দাম দেখানো থেকে বন্ধ করা যায়": "Both can be turned off in More → Backup · PIN · Update → Price display",
+"🛍️ আগের ব্যাচের নিচে সেই ব্যাচের সব জিনিস ছবি আর কয়টা সহ দেখা যায়; চাপ দিলে জিনিসটা খোলে": "🛍️ Earlier batches now list their items with photo and qty; tap one to open it"
 }
