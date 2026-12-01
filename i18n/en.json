@@ -387,7 +387,7 @@
 "ভুল করে বিক্রি লিখলে": "Recorded a sale by mistake? Tap",
 "মাল কিনতে মোট খরচ": "Total cost of goods bought",
 "মাল কেনা": "Goods bought",
-"মাল বিক্রির লাভ": "Profit on goods sold",
+"মাল বিক্রির লাভ": "Profit from goods",
 "মাল যোগ": "Add stock",
 "মাল যোগ করলে এখানে দেখাবে।": "Items you add show here.",
 "মাল ৳": "Goods ৳",
@@ -640,5 +640,14 @@
 "🏷️ দামের তালিকায় বিক্রির দাম হালকা হলুদে, দূর থেকে পড়া যায় না": "🏷️ Selling prices in the list are soft yellow, hard to read from afar",
 "↓ সর্বনিম্ন দাম দামের নিচে ছোট হালকা লাল লেখায়": "↓ Minimum price shown small in faint red under the price",
 "দুইটাই আরও → Backup · PIN · Update → দাম দেখানো থেকে বন্ধ করা যায়": "Both can be turned off in More → Backup · PIN · Update → Price display",
-"🛍️ আগের ব্যাচের নিচে সেই ব্যাচের সব জিনিস ছবি আর কয়টা সহ দেখা যায়; চাপ দিলে জিনিসটা খোলে": "🛍️ Earlier batches now list their items with photo and qty; tap one to open it"
+"🛍️ আগের ব্যাচের নিচে সেই ব্যাচের সব জিনিস ছবি আর কয়টা সহ দেখা যায়; চাপ দিলে জিনিসটা খোলে": "🛍️ Earlier batches now list their items with photo and qty; tap one to open it",
+"💰 লাভ কোথা থেকে এলো": "💰 Where the profit came from",
+"যে জিনিস বিক্রি হয়েছে, প্রতিটার বিক্রির টাকা থেকে কেনা দাম (ভাড়া ও খরচসহ) বাদ দিয়ে লাভ।": "For each item sold: sale money minus purchase cost (incl. fare and costs).",
+"টা বিক্রি · ৳": " sold · ৳",
+"− কেনা ৳": "− cost ৳",
+"⚠️ এর মধ্যে": "⚠️ Of these,",
+"টা হাতে লেখা (জিনিস বদলানোর ঘরে \"বিক্রি\" সংখ্যা দিয়ে), বিক্রির তালিকায় নেই": " were typed in by hand (the \"sold\" number in the item form), not in the sales list",
+"+ রিচার্জ/বিকাশ কমিশন": "+ Recharge/bKash commission",
+"− দোকানের খরচ": "− Shop expenses",
+"💰 হিসাব পাতায় \"এ পর্যন্ত আসল লাভ\"-এ চাপ দিলে দেখা যায় কোন জিনিস থেকে কত লাভ এসেছে": "💰 Tap \"Net profit so far\" on Accounts to see which item each taka of profit came from"
 }
