@@ -649,5 +649,6 @@
 "টা হাতে লেখা (জিনিস বদলানোর ঘরে \"বিক্রি\" সংখ্যা দিয়ে), বিক্রির তালিকায় নেই": " were typed in by hand (the \"sold\" number in the item form), not in the sales list",
 "+ রিচার্জ/বিকাশ কমিশন": "+ Recharge/bKash commission",
 "− দোকানের খরচ": "− Shop expenses",
-"💰 হিসাব পাতায় \"এ পর্যন্ত আসল লাভ\"-এ চাপ দিলে দেখা যায় কোন জিনিস থেকে কত লাভ এসেছে": "💰 Tap \"Net profit so far\" on Accounts to see which item each taka of profit came from"
+"💰 হিসাব পাতায় \"এ পর্যন্ত আসল লাভ\"-এ চাপ দিলে দেখা যায় কোন জিনিস থেকে কত লাভ এসেছে": "💰 Tap \"Net profit so far\" on Accounts to see which item each taka of profit came from",
+"🐞 \"এ পর্যন্ত আসল লাভ\" ভুল বেশি দেখাত: হাতে লেখা বিক্রির সংখ্যা বদলে আবার ০ করলেও তার টাকা থেকে যেত, এখন ঠিক": "🐞 \"Net profit so far\" showed too much: money from a hand-typed sold count stayed after setting it back to 0; fixed"
 }
