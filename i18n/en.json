@@ -656,5 +656,9 @@
 "-এ বিক্রি করতে আবার": " anyway, tap",
 "চাপুন।": "again.",
 "🧾 মেমোতে ছাড় এখন বুদ্ধি করে ভাগ হয়: যে জিনিসের সর্বনিম্ন দামের উপরে জায়গা আছে, ছাড় আগে সেখান থেকে কাটে": "🧾 Memo discounts are now split smartly: taken first from items with room above their minimum price",
-"সর্বনিম্ন মোটের চেয়েও কমে দিলে সতর্ক করে, আবার চাপলে সেভ হয়": "Below the minimum total it warns; tap again to save anyway"
+"সর্বনিম্ন মোটের চেয়েও কমে দিলে সতর্ক করে, আবার চাপলে সেভ হয়": "Below the minimum total it warns; tap again to save anyway",
+"⚠️ সর্বনিম্ন দাম ৳": "⚠️ Minimum price is ৳",
+"। তবুও ৳": ". To sell for ৳",
+"-এ দিতে আবার চাপুন।": " anyway, tap again.",
+"🤝 সর্বনিম্ন দামের নিচে বিক্রি আর আটকায় না: প্রথমবার সতর্ক করে, আবার চাপলে বিক্রি হয় (পরিচিত কাউকে কম দামে দিতে)": "🤝 Selling below the minimum price no longer blocks: it warns once, tap again to sell (for people you know)"
 }
