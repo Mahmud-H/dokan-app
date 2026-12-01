@@ -650,5 +650,11 @@
 "+ রিচার্জ/বিকাশ কমিশন": "+ Recharge/bKash commission",
 "− দোকানের খরচ": "− Shop expenses",
 "💰 হিসাব পাতায় \"এ পর্যন্ত আসল লাভ\"-এ চাপ দিলে দেখা যায় কোন জিনিস থেকে কত লাভ এসেছে": "💰 Tap \"Net profit so far\" on Accounts to see which item each taka of profit came from",
-"🐞 \"এ পর্যন্ত আসল লাভ\" ভুল বেশি দেখাত: হাতে লেখা বিক্রির সংখ্যা বদলে আবার ০ করলেও তার টাকা থেকে যেত, এখন ঠিক": "🐞 \"Net profit so far\" showed too much: money from a hand-typed sold count stayed after setting it back to 0; fixed"
+"🐞 \"এ পর্যন্ত আসল লাভ\" ভুল বেশি দেখাত: হাতে লেখা বিক্রির সংখ্যা বদলে আবার ০ করলেও তার টাকা থেকে যেত, এখন ঠিক": "🐞 \"Net profit so far\" showed too much: money from a hand-typed sold count stayed after setting it back to 0; fixed",
+"সর্বনিম্ন দাম মিলিয়ে মোট অন্তত ৳": "By minimum prices the total should be at least ৳",
+"নেওয়ার কথা। তবুও ৳": ". To sell for ৳",
+"-এ বিক্রি করতে আবার": " anyway, tap",
+"চাপুন।": "again.",
+"🧾 মেমোতে ছাড় এখন বুদ্ধি করে ভাগ হয়: যে জিনিসের সর্বনিম্ন দামের উপরে জায়গা আছে, ছাড় আগে সেখান থেকে কাটে": "🧾 Memo discounts are now split smartly: taken first from items with room above their minimum price",
+"সর্বনিম্ন মোটের চেয়েও কমে দিলে সতর্ক করে, আবার চাপলে সেভ হয়": "Below the minimum total it warns; tap again to save anyway"
 }
