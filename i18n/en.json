@@ -667,5 +667,11 @@
 "\": ৩০% সর্বনিম্ন দাম চালু": "\": 30% minimum on",
 "\": ৩০% সর্বনিম্ন দাম বন্ধ": "\": 30% minimum off",
 "🔻 যে জিনিসে সর্বনিম্ন দাম দেননি, সেখানে ৩০% লাভের দামই সর্বনিম্ন ধরা হয় (বিক্রির দামের বেশি না)": "🔻 Items without their own minimum use the 30%-profit price as minimum (never above the selling price)",
-"🗂️ তালিকা সাজান → জিনিসের ধরন: প্রতিটা ধরনে ৩০% বাটন দিয়ে এটা চালু/বন্ধ": "🗂️ Manage lists → Categories: a 30% button per category turns this on/off"
+"🗂️ তালিকা সাজান → জিনিসের ধরন: প্রতিটা ধরনে ৩০% বাটন দিয়ে এটা চালু/বন্ধ": "🗂️ Manage lists → Categories: a 30% button per category turns this on/off",
+"🖼️ ছবি": "🖼️ Photo",
+"🔍 বড় করে দেখুন": "🔍 View large",
+"🔄 ছবি বদলান": "🔄 Replace photo",
+"✕ চাপ দিয়ে বন্ধ করুন": "✕ Tap to close",
+": ছবি বদলানো হলো": ": photo replaced",
+"🖼️ ছবিতে চাপ দিলে দুইটা অপশন: বড় করে দেখুন, অথবা ছবি বদলান (দামের তালিকা আর জিনিস বদলানোর ঘর দুই জায়গাতেই)": "🖼️ Tap a photo for two options: view it large, or replace it (in the price list and the item form)"
 }
