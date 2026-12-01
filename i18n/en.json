@@ -660,5 +660,12 @@
 "⚠️ সর্বনিম্ন দাম ৳": "⚠️ Minimum price is ৳",
 "। তবুও ৳": ". To sell for ৳",
 "-এ দিতে আবার চাপুন।": " anyway, tap again.",
-"🤝 সর্বনিম্ন দামের নিচে বিক্রি আর আটকায় না: প্রথমবার সতর্ক করে, আবার চাপলে বিক্রি হয় (পরিচিত কাউকে কম দামে দিতে)": "🤝 Selling below the minimum price no longer blocks: it warns once, tap again to sell (for people you know)"
+"🤝 সর্বনিম্ন দামের নিচে বিক্রি আর আটকায় না: প্রথমবার সতর্ক করে, আবার চাপলে বিক্রি হয় (পরিচিত কাউকে কম দামে দিতে)": "🤝 Selling below the minimum price no longer blocks: it warns once, tap again to sell (for people you know)",
+"খালি = ৩০% লাভের দাম ৳": "Empty = 30% profit price ৳",
+"৩০% সর্বনিম্ন দাম": "30% minimum price",
+"বাটন সবুজ থাকলে ওই ধরনের যে জিনিসে নিজে সর্বনিম্ন দাম দেননি, সেখানে ৩০% লাভের দামই সর্বনিম্ন ধরা হবে। চাপ দিয়ে বন্ধ-চালু করুন।": "button green: items of this category without their own minimum use the 30%-profit price as minimum. Tap to turn on/off.",
+"\": ৩০% সর্বনিম্ন দাম চালু": "\": 30% minimum on",
+"\": ৩০% সর্বনিম্ন দাম বন্ধ": "\": 30% minimum off",
+"🔻 যে জিনিসে সর্বনিম্ন দাম দেননি, সেখানে ৩০% লাভের দামই সর্বনিম্ন ধরা হয় (বিক্রির দামের বেশি না)": "🔻 Items without their own minimum use the 30%-profit price as minimum (never above the selling price)",
+"🗂️ তালিকা সাজান → জিনিসের ধরন: প্রতিটা ধরনে ৩০% বাটন দিয়ে এটা চালু/বন্ধ": "🗂️ Manage lists → Categories: a 30% button per category turns this on/off"
 }
