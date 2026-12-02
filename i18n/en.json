@@ -695,5 +695,7 @@
 ": সর্বনিম্ন দাম না দিলে ৩০% লাভের দামের নিচে বিক্রি করতে গেলে সতর্ক করবে কিনা (বিক্রির সময় কাজ করে, তালিকায় কিছু বদলায় না)।": ": if no minimum is set, whether selling below the 30%-profit price gives a warning (works at sale time, changes nothing in the list).",
 "\": ৩০%-এর নিচে বিক্রিতে সতর্ক করবে": "\": will warn when selling below 30%",
 "\": ৩০%-এর নিচে বিক্রিতে আর সতর্ক করবে না": "\": no warning below 30% any more",
-"🗂️ ধরনের বাটনের নাম পরিষ্কার: 👁 দেখান (ছোট দাম দেখানো) আর ⚠️ সীমা (৩০%-এর নিচে বিক্রিতে সতর্কতা)": "🗂️ Clearer category buttons: 👁 Show (small prices) and ⚠️ Limit (warning below 30%)"
+"🗂️ ধরনের বাটনের নাম পরিষ্কার: 👁 দেখান (ছোট দাম দেখানো) আর ⚠️ সীমা (৩০%-এর নিচে বিক্রিতে সতর্কতা)": "🗂️ Clearer category buttons: 👁 Show (small prices) and ⚠️ Limit (warning below 30%)",
+"কোন ধরনে যাবেন?": "Which category?",
+"🟢 দামের তালিকায় নিচে ডানদিকে \"ধরন\" বাটন: চাপ দিলে সব ধরন একসাথে দেখায়, এক চাপে সেই ধরনে চলে যায়": "🟢 \"Category\" button at the bottom right of the price list: shows all categories at once, one tap to jump"
 }
