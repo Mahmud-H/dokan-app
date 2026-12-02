@@ -687,5 +687,13 @@
 "৩০% লাভের দাম (নীল)": "30%-profit price (blue)",
 "ধরন অনুযায়ী লুকাতে: তালিকা সাজান → জিনিসের ধরন → 👁 দাম": "To hide per category: Manage lists → Categories → 👁 Prices",
 "🏷️ ছোট দাম দুইটা শুধু রঙে: লাল = আপনার সর্বনিম্ন, নীল = ৩০% লাভের দাম": "🏷️ The two small prices are now colour-only: red = your minimum, blue = 30%-profit price",
-"🗂️ তালিকা সাজান → জিনিসের ধরন: 👁 দাম বাটনে ধরন অনুযায়ী দেখানো/লুকানো": "🗂️ Manage lists → Categories: 👁 Prices button shows/hides them per category"
+"🗂️ তালিকা সাজান → জিনিসের ধরন: 👁 দাম বাটনে ধরন অনুযায়ী দেখানো/লুকানো": "🗂️ Manage lists → Categories: 👁 Prices button shows/hides them per category",
+"⚠️ সীমা": "⚠️ Limit",
+"👁 দেখান": "👁 Show",
+"৩০% সীমা": "30% limit",
+": দামের নিচে ছোট লাল-নীল দাম দেখাবে কিনা (শুধু দেখার জন্য)।": ": whether the small red/blue prices show under the price (display only).",
+": সর্বনিম্ন দাম না দিলে ৩০% লাভের দামের নিচে বিক্রি করতে গেলে সতর্ক করবে কিনা (বিক্রির সময় কাজ করে, তালিকায় কিছু বদলায় না)।": ": if no minimum is set, whether selling below the 30%-profit price gives a warning (works at sale time, changes nothing in the list).",
+"\": ৩০%-এর নিচে বিক্রিতে সতর্ক করবে": "\": will warn when selling below 30%",
+"\": ৩০%-এর নিচে বিক্রিতে আর সতর্ক করবে না": "\": no warning below 30% any more",
+"🗂️ ধরনের বাটনের নাম পরিষ্কার: 👁 দেখান (ছোট দাম দেখানো) আর ⚠️ সীমা (৩০%-এর নিচে বিক্রিতে সতর্কতা)": "🗂️ Clearer category buttons: 👁 Show (small prices) and ⚠️ Limit (warning below 30%)"
 }
