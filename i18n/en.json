@@ -697,5 +697,12 @@
 "\": ৩০%-এর নিচে বিক্রিতে আর সতর্ক করবে না": "\": no warning below 30% any more",
 "🗂️ ধরনের বাটনের নাম পরিষ্কার: 👁 দেখান (ছোট দাম দেখানো) আর ⚠️ সীমা (৩০%-এর নিচে বিক্রিতে সতর্কতা)": "🗂️ Clearer category buttons: 👁 Show (small prices) and ⚠️ Limit (warning below 30%)",
 "কোন ধরনে যাবেন?": "Which category?",
-"🟢 দামের তালিকায় নিচে ডানদিকে \"ধরন\" বাটন: চাপ দিলে সব ধরন একসাথে দেখায়, এক চাপে সেই ধরনে চলে যায়": "🟢 \"Category\" button at the bottom right of the price list: shows all categories at once, one tap to jump"
+"🟢 দামের তালিকায় নিচে ডানদিকে \"ধরন\" বাটন: চাপ দিলে সব ধরন একসাথে দেখায়, এক চাপে সেই ধরনে চলে যায়": "🟢 \"Category\" button at the bottom right of the price list: shows all categories at once, one tap to jump",
+"সব ধরন": "All categories",
+"২টা বা কম আছে এমন জিনিস (নিজে থেকে)": "Items with 2 or fewer left (automatic)",
+"ধরনের তালিকায় দেখান": "Show in category list",
+"\"কম আছে\" ধরনের তালিকা থেকে লুকানো": "\"Low stock\" hidden from categories",
+"\"কম আছে\" আবার দেখাবে": "\"Low stock\" shown again",
+"📂 খোঁজার ঘরের পাশে \"সব ধরন ▾\" বাটন: চাপ দিলে সব ধরন, এক চাপে বেছে নিন। উপরের ধরনের সারি আর নিচের গোল বাটন বাদ": "📂 \"All categories ▾\" button beside search: tap to pick a category. The chip row and floating button are gone",
+"🗂️ \"কম আছে\" এখন তালিকা সাজানোর ঘরে: অন্য ধরনের মতো আগে-পরে সরানো যায়, 👁 দিয়ে লুকানো যায়": "🗂️ \"Low stock\" is now in Manage lists: reorder it like a category, hide it with 👁"
 }
