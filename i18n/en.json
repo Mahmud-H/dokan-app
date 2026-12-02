@@ -673,5 +673,9 @@
 "🔄 ছবি বদলান": "🔄 Replace photo",
 "✕ চাপ দিয়ে বন্ধ করুন": "✕ Tap to close",
 ": ছবি বদলানো হলো": ": photo replaced",
-"🖼️ ছবিতে চাপ দিলে দুইটা অপশন: বড় করে দেখুন, অথবা ছবি বদলান (দামের তালিকা আর জিনিস বদলানোর ঘর দুই জায়গাতেই)": "🖼️ Tap a photo for two options: view it large, or replace it (in the price list and the item form)"
+"🖼️ ছবিতে চাপ দিলে দুইটা অপশন: বড় করে দেখুন, অথবা ছবি বদলান (দামের তালিকা আর জিনিস বদলানোর ঘর দুই জায়গাতেই)": "🖼️ Tap a photo for two options: view it large, or replace it (in the price list and the item form)",
+"নিজের দেওয়া সর্বনিম্ন দাম ছোট লাল লেখায় দেখান": "Show your own minimum price in small red",
+"৩০% লাভের দাম ছোট নীল লেখায় দেখান": "Show the 30%-profit price in small blue",
+"🏷️ দামের নিচে দুইটা ছোট লেখা: লাল ↓ = আপনার দেওয়া সর্বনিম্ন দাম, নীল ৩০% = ৩০% লাভের দাম": "🏷️ Two small lines under the price: red ↓ = your minimum, blue 30% = the 30%-profit price",
+"দুইটাই আলাদা চালু/বন্ধ: আরও → Backup · PIN · Update → দাম দেখানো": "Turn each on/off: More → Backup · PIN · Update → Price display"
 }
