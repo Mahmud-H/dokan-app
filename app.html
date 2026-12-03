@@ -31,7 +31,7 @@
 *,*::before,*::after{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
 html,body{margin:0}
 body{background:var(--bg);color:var(--fg);font-family:var(--font);font-size:16px;line-height:1.45;-webkit-font-smoothing:antialiased}
-.wrap{max-width:680px;margin:0 auto;padding:0 14px 104px}
+.wrap{max-width:680px;margin:0 auto;padding:0 14px 112px}
 main{padding-top:4px}
 #v-add,#v-sum,#v-more{padding-top:14px}
 input,select,textarea,button{font:inherit;color:inherit}
@@ -272,22 +272,76 @@ tr.bad td{color:var(--danger)}
 .chk{width:34px;height:34px;border-radius:10px;border:2px solid var(--line);display:grid;place-items:center;font-size:18px;font-weight:800;color:var(--accent-fg);background:var(--surface)}
 .item.picked .chk{background:var(--accent);border-color:var(--accent)}
 .rcol{display:flex;align-items:center;gap:6px}
-.selbar{position:fixed;left:0;right:0;bottom:68px;z-index:9;background:var(--fg);color:var(--bg);display:flex;align-items:center;gap:8px;padding:10px 14px;box-shadow:0 -4px 16px rgb(0 0 0/.2)}
+.selbar{position:fixed;left:12px;right:12px;max-width:656px;margin:0 auto;bottom:84px;z-index:9;background:var(--fg);color:var(--bg);display:flex;align-items:center;gap:8px;padding:10px 14px;border-radius:18px;box-shadow:0 8px 24px rgb(0 0 0/.22)}
 .selbar span{flex:1;font-size:15px;font-weight:700}
 .selbar button{border:0;border-radius:10px;padding:8px 14px;font-size:14px;font-weight:700;background:var(--surface);color:var(--fg);cursor:pointer}
 .selbar #selAct{background:var(--accent);color:var(--accent-fg)}
 .selbar button:disabled{opacity:.5}
-.cartbar{position:fixed;left:0;right:0;bottom:68px;z-index:9;background:linear-gradient(135deg,var(--accent) 0%,var(--accent-dark) 100%);color:var(--accent-fg);display:flex;align-items:center;gap:10px;padding:10px 14px;box-shadow:0 -4px 16px rgb(0 0 0/.2)}
+.cartbar{position:fixed;left:12px;right:12px;max-width:656px;margin:0 auto;bottom:84px;z-index:9;background:linear-gradient(135deg,var(--accent) 0%,var(--accent-dark) 100%);color:var(--accent-fg);display:flex;align-items:center;gap:10px;padding:10px 14px;border-radius:18px;box-shadow:0 8px 24px rgb(31 122 82/.3)}
 .cartbar span{flex:1;font-size:15px;font-weight:700}
 .cartbar button{background:#ffffff;color:#165b3d;border:0;border-radius:10px;padding:8px 16px;font:inherit;font-size:15px;font-weight:800;cursor:pointer}
-.selbar:not([hidden]) ~ .toast,.cartbar:not([hidden]) ~ .toast{bottom:130px}
+.selbar:not([hidden]) ~ .toast,.cartbar:not([hidden]) ~ .toast{bottom:146px}
 
-/* ===== BOTTOM NAVIGATION ===== */
-nav{position:fixed;left:0;right:0;bottom:0;height:68px;background:var(--surface);border-top:1px solid var(--line);display:grid;grid-template-columns:repeat(4,1fr);padding:0 4px;align-items:stretch;z-index:8;box-shadow:0 -3px 14px rgb(0 0 0/.07)}
-nav button{border:0;background:none!important;padding:4px 2px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;font-weight:600;font-size:13px;color:var(--muted);cursor:pointer}
-nav button .ni{font-size:20px;line-height:1;padding:3px 14px;border-radius:999px;transition:transform .15s}
-nav button[aria-current="page"]{color:var(--accent);font-weight:700}
-nav button[aria-current="page"] .ni{background:var(--accent-soft);transform:scale(1.06)}
+/* ===== BOTTOM NAVIGATION: APPLE LIQUID GLASS FLOATING DOCK ===== */
+nav{
+  position:fixed;left:12px;right:12px;max-width:656px;margin:0 auto;bottom:10px;height:66px;
+  padding:6px;border-radius:33px;
+  display:grid;grid-template-columns:repeat(4,1fr);align-items:stretch;z-index:10;
+  background:linear-gradient(180deg,rgb(255 255 255/.76) 0%,rgb(240 247 243/.66) 100%);
+  backdrop-filter:blur(22px) saturate(190%);-webkit-backdrop-filter:blur(22px) saturate(190%);
+  border:1px solid rgb(255 255 255/.82);
+  box-shadow:0 10px 30px rgb(15 23 42/.14),0 2px 8px rgb(15 23 42/.06),inset 0 1.5px 0 rgb(255 255 255/.95),inset 0 -1px 0 rgb(15 23 42/.05);
+  overflow:hidden;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) nav{
+  background:linear-gradient(180deg,rgb(36 45 41/.78) 0%,rgb(20 26 23/.72) 100%);
+  border-color:rgb(255 255 255/.16);
+  box-shadow:0 12px 32px rgb(0 0 0/.52),inset 0 1.5px 0 rgb(255 255 255/.2),inset 0 -1px 0 rgb(0 0 0/.35);
+}}
+:root[data-theme="dark"] nav{
+  background:linear-gradient(180deg,rgb(36 45 41/.78) 0%,rgb(20 26 23/.72) 100%);
+  border-color:rgb(255 255 255/.16);
+  box-shadow:0 12px 32px rgb(0 0 0/.52),inset 0 1.5px 0 rgb(255 255 255/.2),inset 0 -1px 0 rgb(0 0 0/.35);
+}
+.nav-glass{
+  position:absolute;top:6px;bottom:6px;left:0;border-radius:27px;pointer-events:none;z-index:0;
+  transition:transform .44s cubic-bezier(.32,1.24,.42,1),width .36s cubic-bezier(.32,1.24,.42,1),opacity .2s;
+  will-change:transform,width;
+}
+.nav-glass::before{
+  content:"";position:absolute;inset:0;border-radius:inherit;
+  background:linear-gradient(155deg,rgb(255 255 255/.9) 0%,rgb(218 244 230/.6) 52%,rgb(31 122 82/.18) 100%);
+  border:1px solid rgb(31 122 82/.18);
+  box-shadow:0 4px 14px rgb(31 122 82/.18),inset 0 2px 3px rgb(255 255 255/.98),inset 0 -2px 6px rgb(31 122 82/.14);
+  transition:transform .28s cubic-bezier(.34,1.4,.5,1);
+}
+.nav-glass::after{
+  content:"";position:absolute;left:14%;right:14%;top:3px;height:38%;border-radius:999px;
+  background:linear-gradient(180deg,rgb(255 255 255/.78) 0%,rgb(255 255 255/0) 100%);
+  pointer-events:none;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .nav-glass::before{
+  background:linear-gradient(155deg,rgb(255 255 255/.22) 0%,rgb(47 163 109/.28) 52%,rgb(22 56 38/.45) 100%);
+  border-color:rgb(255 255 255/.28);
+  box-shadow:0 4px 16px rgb(0 0 0/.38),inset 0 1.5px 2px rgb(255 255 255/.32),inset 0 -2px 6px rgb(47 163 109/.25);
+}
+:root:not([data-theme="light"]) .nav-glass::after{
+  background:linear-gradient(180deg,rgb(255 255 255/.26) 0%,rgb(255 255 255/0) 100%);
+}}
+:root[data-theme="dark"] .nav-glass::before{
+  background:linear-gradient(155deg,rgb(255 255 255/.22) 0%,rgb(47 163 109/.28) 52%,rgb(22 56 38/.45) 100%);
+  border-color:rgb(255 255 255/.28);
+  box-shadow:0 4px 16px rgb(0 0 0/.38),inset 0 1.5px 2px rgb(255 255 255/.32),inset 0 -2px 6px rgb(47 163 109/.25);
+}
+:root[data-theme="dark"] .nav-glass::after{
+  background:linear-gradient(180deg,rgb(255 255 255/.26) 0%,rgb(255 255 255/0) 100%);
+}
+.nav-glass.moving::before{transform:scaleX(1.07) scaleY(.94)}
+nav button{position:relative;z-index:1;border:0;background:none!important;padding:4px 2px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;font-weight:600;font-size:12.5px;color:var(--muted);cursor:pointer;transition:transform .16s,color .2s}
+nav button:active{transform:scale(.92)}
+nav button .ni{font-size:20px;line-height:1;transition:transform .28s cubic-bezier(.32,1.28,.45,1)}
+nav button[aria-current="page"]{color:var(--accent);font-weight:800}
+nav button[aria-current="page"] .ni{transform:translateY(-1px) scale(1.14)}
 
 /* ===== BOTTOM SHEETS, CATEGORY GRID, PHOTO VIEWER & TOAST ===== */
 .sheet-bg{position:fixed;inset:0;background:rgb(15 23 30/.54);backdrop-filter:blur(3px);z-index:20;display:flex;align-items:flex-end;justify-content:center;animation:fadeOv .18s ease-out}
@@ -299,12 +353,12 @@ nav button[aria-current="page"] .ni{background:var(--accent-soft);transform:scal
 .sx{position:sticky;top:0;align-self:flex-end;margin:-6px -4px -50px 0;width:42px;height:42px;flex:none;border-radius:50%;border:0;background:var(--surface2);color:var(--muted);font-size:18px;z-index:2;display:grid;place-items:center;cursor:pointer}
 .sx:active{transform:scale(.94)}
 
-.toast{position:fixed;left:50%;transform:translateX(-50%);bottom:80px;background:#1f2937;color:#ffffff;padding:12px 18px;border-radius:14px;display:flex;gap:14px;align-items:center;z-index:30;max-width:calc(100% - 32px);font-size:15px;font-weight:600;box-shadow:0 8px 24px rgb(0 0 0/.24)}
+.toast{position:fixed;left:50%;transform:translateX(-50%);bottom:88px;background:#1f2937;color:#ffffff;padding:12px 18px;border-radius:14px;display:flex;gap:14px;align-items:center;z-index:30;max-width:calc(100% - 32px);font-size:15px;font-weight:600;box-shadow:0 8px 24px rgb(0 0 0/.24)}
 .toast button{background:#fbbf24;color:#1f2937;border:0;border-radius:8px;padding:4px 12px;font-weight:800;white-space:nowrap;cursor:pointer}
 
-#list{padding-bottom:64px}
-.catfab{position:fixed;right:16px;bottom:84px;z-index:8;height:50px;border:0;border-radius:999px;background:var(--accent);color:var(--accent-fg);font:inherit;font-size:15px;font-weight:700;padding:0 18px;display:flex;align-items:center;gap:8px;box-shadow:0 6px 16px rgb(31 122 82/.35);max-width:60vw}
-.catfab span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.catfab.up{bottom:140px}.catfab[hidden]{display:none}
+#list{padding-bottom:76px}
+.catfab{position:fixed;right:16px;bottom:88px;z-index:8;height:50px;border:0;border-radius:999px;background:var(--accent);color:var(--accent-fg);font:inherit;font-size:15px;font-weight:700;padding:0 18px;display:flex;align-items:center;gap:8px;box-shadow:0 6px 16px rgb(31 122 82/.35);max-width:60vw}
+.catfab span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.catfab.up{bottom:148px}.catfab[hidden]{display:none}
 .catgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
 .catpick{display:flex;align-items:center;gap:10px;border:1.5px solid var(--line);background:var(--surface);border-radius:14px;padding:11px 12px;font:inherit;color:var(--fg);text-align:left;min-width:0;cursor:pointer;box-shadow:var(--shadow)}
 .catpick[aria-pressed="true"]{border-color:var(--accent);background:var(--accent-soft)}
@@ -330,8 +384,12 @@ nav button[aria-current="page"] .ni{background:var(--accent-soft);transform:scal
 .themeseg button{border:1.5px solid var(--line);background:var(--surface);border-radius:12px;padding:10px 4px;font-weight:700;cursor:pointer}
 .themeseg button[aria-pressed="true"]{background:var(--accent);color:var(--accent-fg);border-color:var(--accent);box-shadow:0 2px 8px rgb(31 122 82/.2)}
 details summary{cursor:pointer}
-@media (prefers-reduced-motion:no-preference){main>section:not([hidden]){animation:fadeIn .2s ease}}
-@keyframes fadeIn{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:no-preference){
+  main>section.slide-r{animation:slideR .26s cubic-bezier(.22,1,.36,1)}
+  main>section.slide-l{animation:slideL .26s cubic-bezier(.22,1,.36,1)}
+}
+@keyframes slideR{from{opacity:.35;transform:translateX(26px)}to{opacity:1;transform:none}}
+@keyframes slideL{from{opacity:.35;transform:translateX(-26px)}to{opacity:1;transform:none}}
 [hidden]{display:none!important}
 </style></head><body>
 
@@ -399,6 +457,7 @@ details summary{cursor:pointer}
 </div>
 
 <nav>
+  <span class="nav-glass" id="navGlass" aria-hidden="true"></span>
   <button type="button" data-v="list" aria-current="page"><span class="ni" aria-hidden="true">🏷️</span>দাম দেখুন</button>
   <button type="button" data-v="add"><span class="ni" aria-hidden="true">➕</span>মাল যোগ</button>
   <button type="button" data-v="sum"><span class="ni" aria-hidden="true">📊</span>হিসাব</button>
@@ -522,7 +581,7 @@ details summary{cursor:pointer}
 <div class="toast" id="toast" hidden><span id="toastMsg"></span><button type="button" id="toastBtn" hidden></button></div>
 
 <script>
-const APPV="4.5";
+const APPV="4.6";
 const REMOTE="https://raw.githubusercontent.com/Mahmud-H/dokan-app/main/app.html";
 const SEED={"v":3,"items":[],"days":{}};
 const NATIVE=typeof window.Android!=="undefined";
@@ -889,12 +948,33 @@ $("chips").onclick=e=>{const b=e.target.closest(".chip");if(!b)return;cat=b.data
 
 $("q").oninput=()=>{$("qx").hidden=!$("q").value;render()};
 $("qx").onclick=()=>{$("q").value="";$("qx").hidden=true;render();$("q").focus()};
+const TAB_ORDER=["list","add","sum","more"];let glassTimer=null;
+function moveNavGlass(animate){
+  const g=$("navGlass"),btn=document.querySelector('nav button[aria-current="page"]');
+  if(!g||!btn)return;
+  if(!animate){
+    const prev=g.style.transition;g.style.transition="none";
+    g.style.width=btn.offsetWidth+"px";g.style.transform=`translate3d(${btn.offsetLeft}px,0,0)`;
+    void g.offsetWidth;g.style.transition=prev;return;
+  }
+  g.classList.remove("moving");void g.offsetWidth;g.classList.add("moving");
+  g.style.width=btn.offsetWidth+"px";g.style.transform=`translate3d(${btn.offsetLeft}px,0,0)`;
+  clearTimeout(glassTimer);glassTimer=setTimeout(()=>g.classList.remove("moving"),260);
+}
+window.addEventListener("resize",()=>moveNavGlass(false));
 document.querySelectorAll("nav button").forEach(b=>b.onclick=()=>show(b.dataset.v));
 function show(v){
   if((v==="sum"||v==="more")&&S.prefs.pin&&Date.now()>=unlockedUntil){withPin(()=>show(v));return}
   if(v==="more"&&view!=="more")moreView="home";
-  view=v;["list","add","sum","more"].forEach(x=>$("v-"+x).hidden=x!==v);
+  const prevIdx=TAB_ORDER.indexOf(view),nextIdx=TAB_ORDER.indexOf(v);
+  const changed=view!==v;
+  view=v;["list","add","sum","more"].forEach(x=>{const el=$("v-"+x);el.hidden=x!==v;el.classList.remove("slide-r","slide-l")});
+  if(changed&&prevIdx>=0&&nextIdx>=0){
+    const sec=$("v-"+v);void sec.offsetWidth;
+    sec.classList.add(nextIdx>prevIdx?"slide-r":"slide-l");
+  }
   document.querySelectorAll("nav button").forEach(b=>{if(b.dataset.v===v)b.setAttribute("aria-current","page");else b.removeAttribute("aria-current")});
+  moveNavGlass(changed);
   $("searchBox").hidden=$("noteRow").hidden=$("toolsRow").hidden=v!=="list";
   document.querySelector("header").hidden=v!=="list";
   if(v!=="list"&&(selMode||reorderMode)){selMode=false;reorderMode=false;picked.clear();toolsUI()}
@@ -1756,6 +1836,7 @@ function slowHtml(){
 function applyTheme(){const t=S.prefs.theme||"system";if(t==="system")delete document.documentElement.dataset.theme;else document.documentElement.dataset.theme=t}
 /* ---------- নতুন কী আছে (Play Store-এর মতো) ---------- */
 const CHANGES=[
+ ["4.6","৩ ডিসেম্বর ২০২৬",["🫧 নিচের বারে Apple Liquid Glass অ্যানিমেশন: এক অপশন থেকে আরেক অপশনে গেলে কাঁচের মতো ভাসমান পিল ও স্ক্রিন স্লাইড হয়ে যাবে"]],
  ["4.5","৩ ডিসেম্বর ২০২৬",["🟢 নিচে ডানদিকের গোল \"ধরন\" বাটন আবার ফিরে এলো, উপরের \"সব ধরন ▾\" বাটনের সাথে দুটোই থাকবে"]],
  ["4.5","৩ ডিসেম্বর ২০২৬",["✨ নতুন মডার্ন UI: আরও পরিষ্কার কার্ড, আইকন টাইলস, সুন্দর ডার্ক/লাইট মোড ও গোছানো ডিজাইন (আগের সব ডাটা ও ফিচার একই আছে)"]],
  ["4.4","২ ডিসেম্বর ২০২৬",["📂 খোঁজার ঘরের পাশে \"সব ধরন ▾\" বাটন: চাপ দিলে সব ধরন, এক চাপে বেছে নিন। উপরের ধরনের সারি আর নিচের গোল বাটন বাদ","🗂️ \"কম আছে\" এখন তালিকা সাজানোর ঘরে: অন্য ধরনের মতো আগে-পরে সরানো যায়, 👁 দিয়ে লুকানো যায়"]],
@@ -1806,7 +1887,7 @@ function showWhatsNew(all){
 $("wnBg").onclick=e=>{if(e.target===$("wnBg")){$("wnBg").hidden=true;S.prefs.seenVer=APPV;saveNow()}};
 
 /* ---------- boot ---------- */
-loadState();applyLang();applyTheme();recount();ensureLists();stampAll(false);renderChips();["b-cat","o-cat"].forEach(id=>fillSel($(id),"cats",L("cats")[0]));$("sortSel").value=S.prefs.sort||"name";setLayout(S.prefs.view==="grid",true);render();fillPlaces();drawVars("o");
+loadState();applyLang();applyTheme();recount();ensureLists();stampAll(false);renderChips();["b-cat","o-cat"].forEach(id=>fillSel($(id),"cats",L("cats")[0]));$("sortSel").value=S.prefs.sort||"name";setLayout(S.prefs.view==="grid",true);render();fillPlaces();drawVars("o");moveNavGlass(false);requestAnimationFrame(()=>moveNavGlass(false));
 if(NATIVE)try{Android.ready()}catch(e){}
 setTimeout(autoSync,4000);
 if(S.prefs.seenVer!==APPV){if(S.items.length||S.prefs.seenVer)setTimeout(()=>{if(S.prefs.seenVer!==APPV)showWhatsNew(false)},600);else{S.prefs.seenVer=APPV}}
