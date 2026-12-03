@@ -704,5 +704,6 @@
 "\"কম আছে\" ধরনের তালিকা থেকে লুকানো": "\"Low stock\" hidden from categories",
 "\"কম আছে\" আবার দেখাবে": "\"Low stock\" shown again",
 "📂 খোঁজার ঘরের পাশে \"সব ধরন ▾\" বাটন: চাপ দিলে সব ধরন, এক চাপে বেছে নিন। উপরের ধরনের সারি আর নিচের গোল বাটন বাদ": "📂 \"All categories ▾\" button beside search: tap to pick a category. The chip row and floating button are gone",
-"🗂️ \"কম আছে\" এখন তালিকা সাজানোর ঘরে: অন্য ধরনের মতো আগে-পরে সরানো যায়, 👁 দিয়ে লুকানো যায়": "🗂️ \"Low stock\" is now in Manage lists: reorder it like a category, hide it with 👁"
+"🗂️ \"কম আছে\" এখন তালিকা সাজানোর ঘরে: অন্য ধরনের মতো আগে-পরে সরানো যায়, 👁 দিয়ে লুকানো যায়": "🗂️ \"Low stock\" is now in Manage lists: reorder it like a category, hide it with 👁",
+"🟢 নিচে ডানদিকের গোল \"ধরন\" বাটন আবার ফিরে এলো, উপরের \"সব ধরন ▾\" বাটনের সাথে দুটোই থাকবে": "🟢 The round \"Category\" button at the bottom right is back, alongside the \"All categories ▾\" button at the top"
 }
