@@ -713,5 +713,20 @@
 "বাদে)": "deducted)",
 "💰 হিসাবে নতুন অংশ: দোকানে যা মাল আছে সব ঠিক করা দামে বিক্রি হলে প্রতিটা ধরনে পুঁজি বাদে কত লাভ থাকবে": "💰 New in Accounts: profit per category after capital if all stock sells at the set price",
 "দোকানে মাল আছে কার্ডে সব বিক্রি হলে লাভও দেখায়": "Goods in shop card also shows profit if all sold",
-"দোকানে মাল যোগ করলে এখানে দেখাবে।": "Will show here once you add goods."
+"দোকানে মাল যোগ করলে এখানে দেখাবে।": "Will show here once you add goods.",
+"📅 আজকের হিসাব": "📅 Today's report",
+"মোট বিক্রি (": "Total sales (",
+"টা জিনিস)": " items)",
+"নগদে পেলাম": "Received in cash",
+"বাকিতে দিলাম": "Given on credit",
+"+ রিচার্জ/বিকাশ/বিল কমিশন": "+ recharge/bKash/bill commission",
+"আজকের আসল লাভ": "Today's net profit",
+"🛍️ আজ যা বিক্রি হলো": "🛍️ Sold today",
+"করে": "each",
+"বাকি:": "Due:",
+"আজ এখনো কিছু বিক্রি হয়নি।": "Nothing sold today yet.",
+"📱 রিচার্জ/বিকাশ/বিল": "📱 Recharge/bKash/bill",
+"কমিশন ৳": "commission ৳",
+"💸 আজকের খরচ": "💸 Today's expenses",
+"📅 হিসাব পাতায় \"আজ বিক্রি\" কার্ডে চাপ দিলে আজকের পুরো হিসাব: কী কী বিক্রি হলো, নগদ আর বাকি, লাভ, কমিশন, খরচ আর আজকের আসল লাভ": "📅 Tap the \"Sold today\" card in Accounts for today's full report: items sold, cash and credit, profit, commission, expenses and today's net profit"
 }
