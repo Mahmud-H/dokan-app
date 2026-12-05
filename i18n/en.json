@@ -705,5 +705,13 @@
 "\"কম আছে\" আবার দেখাবে": "\"Low stock\" shown again",
 "📂 খোঁজার ঘরের পাশে \"সব ধরন ▾\" বাটন: চাপ দিলে সব ধরন, এক চাপে বেছে নিন। উপরের ধরনের সারি আর নিচের গোল বাটন বাদ": "📂 \"All categories ▾\" button beside search: tap to pick a category. The chip row and floating button are gone",
 "🗂️ \"কম আছে\" এখন তালিকা সাজানোর ঘরে: অন্য ধরনের মতো আগে-পরে সরানো যায়, 👁 দিয়ে লুকানো যায়": "🗂️ \"Low stock\" is now in Manage lists: reorder it like a category, hide it with 👁",
-"🟢 নিচে ডানদিকের গোল \"ধরন\" বাটন আবার ফিরে এলো, উপরের \"সব ধরন ▾\" বাটনের সাথে দুটোই থাকবে": "🟢 The round \"Category\" button at the bottom right is back, alongside the \"All categories ▾\" button at the top"
+"🟢 নিচে ডানদিকের গোল \"ধরন\" বাটন আবার ফিরে এলো, উপরের \"সব ধরন ▾\" বাটনের সাথে দুটোই থাকবে": "🟢 The round \"Category\" button at the bottom right is back, alongside the \"All categories ▾\" button at the top",
+"সব বিক্রি হলে ধরন অনুযায়ী লাভ": "Profit by category if all stock sells",
+"দোকানে যা মাল আছে, সব ঠিক করা দামে বিক্রি হলে পুঁজি (কেনা দাম, ভাড়া ও খরচসহ) বাদ দিয়ে কত লাভ থাকবে।": "If all the goods in the shop sell at the set price, the profit left after subtracting capital (purchase price incl. fare and costs).",
+"· পুঁজি ৳": "· capital ৳",
+"সব ধরন মিলিয়ে লাভ (পুঁজি ৳": "All categories profit (capital ৳",
+"বাদে)": "deducted)",
+"💰 হিসাবে নতুন অংশ: দোকানে যা মাল আছে সব ঠিক করা দামে বিক্রি হলে প্রতিটা ধরনে পুঁজি বাদে কত লাভ থাকবে": "💰 New in Accounts: profit per category after capital if all stock sells at the set price",
+"দোকানে মাল আছে কার্ডে সব বিক্রি হলে লাভও দেখায়": "Goods in shop card also shows profit if all sold",
+"দোকানে মাল যোগ করলে এখানে দেখাবে।": "Will show here once you add goods."
 }
